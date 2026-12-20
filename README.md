@@ -1,1 +1,1 @@
-# sudoku-pea
+# sudoku-peak
